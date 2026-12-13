@@ -590,7 +590,7 @@ footer nav a:hover{color:var(--text)}
       <div class="label">Mentors</div>
       <div class="roster">
         <div class="badge" style="--c:var(--ink)" data-id="MENTOR"><span class="hx"><img src="assets/av-nikolay.jpg" alt=""></span><b>Nikolay Avdyunin</b><em>Main mentor</em><span>In the lab with us after classes: design process, code and game strategy.</span></div>
-        <div class="badge" style="--c:var(--ink)" data-id="MENTOR"><span class="hx"><img src="assets/av-serzhan.jpg" alt=""></span><b>Serzhan</b><em>Team mentor</em><span>Teaches us to solve problems ourselves.</span></div>
+        <div class="badge" style="--c:var(--ink)" data-id="MENTOR"><span class="hx"><img class="hq" src="assets/av-serzhan.jpg" alt=""></span><b>Serzhan</b><em>Team mentor</em><span>Teaches us to solve problems ourselves.</span></div>
       </div>
     </div>
   </section>
@@ -1049,7 +1049,7 @@ var team=[
  ['nurasyl','Nurasyl','Builder','Builds mechanisms','build'],
  ['baura','Baura','Builder','Builds & tests the intake','build']
 ];
-var HQ=['dinislam','madiyar','yerbolat','azamat','zangar','didar','daniyal','kausar','ayukhan','nurasyl','baura'];
+var HQ=['dinislam','madiyar','yerbolat','azamat','didar','daniyal','kausar','ayukhan','nurasyl','baura'];
 var roster=document.getElementById('roster');
 team.forEach(function(t,i){
   var d=document.createElement('div'); d.className='badge'+(t[5]?' cap':''); d.dataset.f=t[4]; d.dataset.id='AG-'+String(i+1).padStart(2,'0'); d.style.setProperty('--c',C[t[4]]);
